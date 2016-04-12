@@ -3,7 +3,7 @@
 # Coinfide payment processing
 
 * [Home](Home)
-* [Starting up an registration](starting_up)
-* [Payment process and options](payment_process)
-* [API methods and objects](api)
+* [Starting up an registration](Starting up)
+* [Payment process and options](Payment process)
+* [API methods and objects](API)
 * [PHP SDK](PHP-SDK)
