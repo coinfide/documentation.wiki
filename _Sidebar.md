@@ -4,5 +4,5 @@
 
 * [Starting up an registration](starting_up)
 * [Payment process and options](payment_process)
-* [API methods and objects](api_methods)
+* [API methods and objects](api)
 * [PHP SDK](php_sdk)
