@@ -151,3 +151,11 @@ Account represents Buyer, Seller or any other person involved in payment process
 | paymentMethodCode |          | String(100)               | Payment method code                  |
 | payer             | *        | [Account](#account)       | Payer object                         |
 | parameters        |          | [Parameter](#parameter)[] | Additional parameters                |
+
+### Transaction status codes 
+
+| Code | Status      |
+|------|-------------|
+| S    | Successful  |
+| P    | Pending     |
+| F    | Failed      |
