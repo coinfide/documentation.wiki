@@ -282,7 +282,7 @@ Account represents Buyer, Seller or any other person involved in payment process
 ### Possible item types
 
 | Code | Type     |
-|------|----------|
+|:----:|----------|
 | I    | Item     |
 | S    | Shipping |
 
@@ -365,7 +365,7 @@ Account represents Buyer, Seller or any other person involved in payment process
 ### Transaction status codes 
 
 | Code | Status      |
-|------|-------------|
+|:----:|-------------|
 | S    | Successful  |
 | P    | Pending     |
 | F    | Failed      |
