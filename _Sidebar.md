@@ -6,7 +6,7 @@
 * [Starting up an registration](Starting up)
 * [Payment process and options](Payment process)
 * API
-  * [General approach](General approach)
-  * [API Objects](API objects)
+  * [General approach](General-approach)
+  * [API Objects](API-objects)
   * [API Methods](API methods)
 * [PHP SDK](PHP-SDK)
