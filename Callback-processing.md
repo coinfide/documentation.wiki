@@ -24,3 +24,11 @@ Callback is a POST request; raw POST data contains JSON with the following field
 | transactions    |          | [Transaction](../API-objects#transaction)[] | List of order transactions      |
 
 # Verification
+
+Callback is signed using your Secret ("Profile" &rarr; "Business details" &rarr; "API access"). The signature is passed with ```X-Body-Checksum``` HTTP header, and contains md5 of POST callback body json and your Secret, glued together, so you can use the following code to check if the callback is genuine:
+
+```
+if (md5(POST_RAW_BODY + Secret) = headers[X-Body-Checksum]) {
+    //the callback is valid, process it
+}
+```
