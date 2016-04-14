@@ -12,6 +12,6 @@ Callback is a POST request; raw POST data contains JSON with the following field
 |-----------|----------|------|-------------|
 | externalOrderId |  | String | Merchant's order ID |
 | uid | * | String(36) | Coinfide platform's unique order id |
-| seller | * | [](API-objects#Account) | Seller information |
+| seller | * | [Account](API-objects#Account) | Seller information |
 
 # Verification
