@@ -9,4 +9,5 @@
   * [General approach](General-approach)
   * [API Objects](API-objects)
   * [API Methods](API methods)
+  * [Callback processing](Callback processing)
 * [PHP SDK](PHP-SDK)
