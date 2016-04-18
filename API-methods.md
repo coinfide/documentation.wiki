@@ -1,4 +1,4 @@
-For technical details on calling the API, please consult the [General approach](../General-approach) section.
+For technical details on calling the API, please consult the [General approach](General-approach) section.
 
 Each call will return [ErrorData](../API-objects#errordata) object or result described in the tables below.
 
