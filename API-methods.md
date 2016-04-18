@@ -4,6 +4,8 @@ Each call will return [ErrorData](API-objects#errordata) object or result descri
 
 Coinfide platform supports the following methods:
 
+* [Get token](#get-token-authtoken)
+
 # Get token, ```/auth/token```
 
 There are two types of calls, one creates new token (other tokens are not invalidated), or refreshes already existing token.
@@ -24,3 +26,10 @@ There are two types of calls, one creates new token (other tokens are not invali
 
 ## Response
 
+| Parameter    | Required | Type    | Description                                    |
+|--------------|:--------:|---------|------------------------------------------------|
+| success      | *        | Integer | Success indication, 1 or 0                     |
+| errorData    | *        | String  | Present only on failure                        |
+| accessToken  | *        | String  | Access token                                   |
+| refreshToken | *        | String  | Refresh token to use in token refresh requests |
+| expiresIn    | *        | String  | Token lifetime, default 3600                   |
