@@ -339,7 +339,7 @@ Account represents Buyer, Seller or any other person involved in payment process
 | Parameter         | Required | Type                      | Description                          |
 |-------------------|:--------:|---------------------------|--------------------------------------|
 | uid               | *        | String(10)                | Transaction UID in Coinfide platform |
-| type              | *        | String(1)                 | Type, see [transaction type](#transaction-types)                     |
+| type              | *        | String(1)                 | Type, see [transaction types](#transaction-types)                     |
 | action            | *        | String(2)                 | Actions, see [transaction actions](#transaction-actions) |
 | status            | *        | String(1)                 | Status, see [transaction status codes](#transaction-status-codes) |
 | amount            | *        | BigDecimal(14,2)          | Transaction amount                   |
