@@ -339,8 +339,8 @@ Account represents Buyer, Seller or any other person involved in payment process
 | Parameter         | Required | Type                      | Description                          |
 |-------------------|:--------:|---------------------------|--------------------------------------|
 | uid               | *        | String(10)                | Transaction UID in Coinfide platform |
-| type              | *        | String(1)                 | Transaction type                     |
-| action            | *        | String(2)                 | Transaction action                   |
+| type              | *        | String(1)                 | Type, see [transaction type](#transaction-types)                     |
+| action            | *        | String(2)                 | Actions, see [transaction actions](#transaction-actions) |
 | status            | *        | String(1)                 | Status, see [transaction status codes](#transaction-status-codes) |
 | amount            | *        | BigDecimal(14,2)          | Transaction amount                   |
 | paymentMethodCode |          | String(100)               | Payment method code                  |
@@ -369,3 +369,26 @@ Account represents Buyer, Seller or any other person involved in payment process
 | S    | Successful  |
 | P    | Pending     |
 | F    | Failed      |
+
+
+### Transaction types
+
+| Code | Type                   |
+|:----:|------------------------|
+| I    | Money In (Deposit)     |
+| T    | Transfer               |
+| O    | Money Out (Withdrawal) |
+
+### Transaction actions
+
+| Code | Type                          |
+|:----:|-------------------------------|
+| PR   | Purchase                      |
+| RF   | Refund Full                   |
+| RP   | Refund Partial                |
+| CF   | Chargeback Full               |
+| CP   | Chargeback Partial            |
+| RD   | Transfer from Rolling Reserve |
+| RC   | Transfer to Rolling Reserve   |
+| CR   | Correction                    |
+| TA   | Fee                           |
