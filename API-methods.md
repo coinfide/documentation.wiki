@@ -5,6 +5,7 @@ Each call will return [ErrorData](API-objects#errordata) object or result descri
 Coinfide platform supports the following methods:
 
 * [Get token](#get-token-authtoken)
+* [Create order](#create-order-ordercreate)
 
 # Get token, ```/auth/token```
 
@@ -33,3 +34,5 @@ There are two types of calls, one creates new token (other tokens are not invali
 | accessToken  | *        | String  | Access token                                   |
 | refreshToken | *        | String  | Refresh token to use in token refresh requests |
 | expiresIn    | *        | String  | Token lifetime, default 3600                   |
+
+# Create order, ```/order/create```
