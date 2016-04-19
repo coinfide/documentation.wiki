@@ -6,7 +6,7 @@ Payment processing workflow:
 
 1.  Merchant’s eShop shows cart page to the customer;
 1. Customer asks for checkout;
-1. eShop calls [Get Token](API-methods#get-token-gettoken) service on Coinfide platform, providing API Username and Password;
+1. eShop calls [Get Token](API-methods#get-token-authtoken) service on Coinfide platform, providing API Username and Password;
 1. Coinfide platform authenticates and authorizes API user and returns Access Token in response;
 1. eShop calls [Create Order](API-methods#create-order-ordercreate) service on Coinfide platform, providing order data;
 1. Coinfide platform processes and saves order data and provides Order UID, Data
