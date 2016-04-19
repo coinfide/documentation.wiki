@@ -37,6 +37,8 @@ There are two types of calls, one creates new token (other tokens are not invali
 
 # Create order, ```/order/create```
 
+Posts and order to Coinfide system. Payment form URL is returned.
+
 ## Order request
 
 | Parameter | Required | Type                       | Description       |
