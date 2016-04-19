@@ -42,3 +42,18 @@ There are two types of calls, one creates new token (other tokens are not invali
 | Parameter | Required | Type                       | Description       |
 |-----------|:--------:|----------------------------|-------------------|
 | order     | *        | [Order](API-objects#order) | Order information |
+
+
+## Error response
+
+| Parameter     | Required | Type                           | Description       |
+|---------------|:--------:|--------------------------------|-------------------|
+| errorData     | *        | [Order](API-objects#errordata) | Error information |
+
+## Success response
+
+| Parameter   | Required | Type   | Description                                                |
+|-------------|:--------:|--------|------------------------------------------------------------|
+| orderId     |          | String | Order id in Coinfide platform                              |
+| state       |          | String | Order operation status, possible value: "success"          |
+| redirectUrl |          | String | URL of a payment form, user must be redirected to this url |
