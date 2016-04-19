@@ -3,8 +3,8 @@
 # Coinfide payment processing
 
 * [Home](Home)
-* [Starting up an registration](Starting up)
-* [Payment process and options](Payment process)
+* [Starting up an registration](Starting-up)
+* [Payment process and options](Payment-process)
 * API
   * [General approach](General-approach)
   * [API Objects](API-objects)
