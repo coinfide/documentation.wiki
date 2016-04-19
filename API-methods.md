@@ -36,3 +36,9 @@ There are two types of calls, one creates new token (other tokens are not invali
 | expiresIn    | *        | String  | Token lifetime, default 3600                   |
 
 # Create order, ```/order/create```
+
+## Order request
+
+| Parameter | Required | Type                       | Description       |
+|-----------|:--------:|----------------------------|-------------------|
+| order     | *        | [Order](API-objects#order) | Order information |
