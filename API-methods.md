@@ -51,7 +51,7 @@ Posts and order to Coinfide system. Payment form URL is returned.
 
 | Parameter   | Required | Type   | Description                                                |
 |-------------|:--------:|--------|------------------------------------------------------------|
-| errorData   |          | [Order](API-objects#errordata) | Present only on failure            |
+| errorData   |          | [ErrorData](API-objects#errordata) | Present only on failure        |
 | orderId     |          | String | Order ID in Coinfide platform                              |
 | state       |          | String | Order operation status, possible value: "success"          |
 | redirectUrl |          | String | URL of a payment form, user must be redirected to this url |
@@ -71,6 +71,6 @@ Refunds an order, fully or partially.
 
 | Parameter   | Required | Type   | Description                                                |
 |-------------|:--------:|--------|------------------------------------------------------------|
-| errorData   |          | [Order](API-objects#errordata) | Present only on failure            |
+| errorData   |          | [ErrorData](API-objects#errordata) | Present only on failure        |
 | orderId     |          | String | Order ID in Coinfide platform                              |
 | order       |          | [Order](API-objects#order) | Order object                           |
