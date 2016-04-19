@@ -6,6 +6,6 @@ Two environments are available - ```demo``` and ```prod```. Both have different 
 
 First, register and confirm your e-mail on the demo dashboard (http://demo-dashboard.enauda.com/). The account you have just created is yet unable to process production transactions, but shortly after the e-mail confirmation test accounts will be created and e-mailed to you (make sure to use valid e-mail and check your spam folder).
 
-These test accounts (with e-mails in form of test-merchant-XXXX@enauda.com) can process transactions, but only in ```TS1``` virtual currency - be sure to use it in development. Login to dashboard, navigate to "Profile" &rarr; "Business details" &rarr; "API access", and create API user, password and secret to user throughout API calls.
+These test accounts (with e-mails in form of test-merchant-XXXX@enauda.com) can process transactions, but only in ```TS1``` virtual currency - be sure to use it in development. Login to dashboard, navigate to "Profile" &rarr; "Business details" &rarr; "API access", and create API user, password and secret to use throughout API calls.
 
 After completing the integration process and confirming your legal entity, repeat the registartion on https://dashboard.coinfide.com/ and start using Coinfide services.
