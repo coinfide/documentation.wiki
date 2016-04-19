@@ -6,6 +6,8 @@ Coinfide platform supports the following methods:
 
 * [Get token](#get-token-authtoken)
 * [Create order](#create-order-ordercreate)
+* [Refund order](#refund-order-orderrefund)
+
 
 # Get token, ```/auth/token```
 
@@ -45,17 +47,30 @@ Posts and order to Coinfide system. Payment form URL is returned.
 |-----------|:--------:|----------------------------|-------------------|
 | order     | *        | [Order](API-objects#order) | Order information |
 
-
-## Error response
-
-| Parameter     | Required | Type                           | Description       |
-|---------------|:--------:|--------------------------------|-------------------|
-| errorData     | *        | [Order](API-objects#errordata) | Error information |
-
-## Success response
+## Response
 
 | Parameter   | Required | Type   | Description                                                |
 |-------------|:--------:|--------|------------------------------------------------------------|
-| orderId     |          | String | Order id in Coinfide platform                              |
+| errorData   |          | [Order](API-objects#errordata) | Present only on failure            |
+| orderId     |          | String | Order ID in Coinfide platform                              |
 | state       |          | String | Order operation status, possible value: "success"          |
 | redirectUrl |          | String | URL of a payment form, user must be redirected to this url |
+
+# Refund order, ```/order/refund```
+
+Refunds an order, fully or partially.
+
+## Refund request
+
+| Parameter | Required | Type             | Description                   |
+|-----------|:--------:|------------------|-------------------------------|
+| orderId   | *        | String           | Order ID in Coinfide platform |
+| admount   | *        | BigDecimal(14,2) | Refund amount                 |
+
+## Response
+
+| Parameter   | Required | Type   | Description                                                |
+|-------------|:--------:|--------|------------------------------------------------------------|
+| errorData   |          | [Order](API-objects#errordata) | Present only on failure            |
+| orderId     |          | String | Order ID in Coinfide platform                              |
+| order       |          | [Order](API-objects#order) | Order object                           |
