@@ -1,3 +1,12 @@
 [Coinfide platform](http://coinfide.com) platform allows receiving payments from credit cards, paypal and Latvian bank-links.
 
-To begin please read [Starting up](starting_up) and [Payment process](payment_process) first, after that you can integrate with us using [JSON API](api) directly or through [PHP SDK](PHP-SDK) / numerous e-commerce plugins.
+To begin with, please read [Starting up and registration](Starting-up) section that explains how do you get access to the Coinfide platform. Next, get yourself acquainted with overall [payment process](Payment-process), read about [API basics](General-approach), and feel free to use one of provided SDK's or ready plugins:
+
+*SDK's:*
+
+* [PHP](https://github.com/coinfide/php-sdk)
+
+*Plugins:*
+
+
+In case of any question, feel free to cotact us on ask@coinfide.com.
