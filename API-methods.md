@@ -111,7 +111,7 @@ Retrieves order details. Only uid OR externalOrderId must be present!
 | Parameter   | Required | Type   | Description                                                |
 |-------------|:--------:|--------|------------------------------------------------------------|
 | errorData   |          | [ErrorData](API-objects#errordata) | Present only on failure        |
-| orderList   | *        | [Order](API-objects#orderlist)     | List of orders                 |
+| orderList   | *        | [OrderList](API-objects#orderlist)     | List of orders                 |
 
 
 # Set order status, ```/order/status```
@@ -130,4 +130,4 @@ Changes order status, see [possible order statuses](API-objects#possible-order-s
 | Parameter   | Required | Type   | Description                                                |
 |-------------|:--------:|--------|------------------------------------------------------------|
 | errorData   |          | [ErrorData](API-objects#errordata) | Present only on failure        |
-| orderList   | *        | [Order](API-objects#orderlist)     | List of orders                 |   
+| orderList   | *        | [OrderList](API-objects#orderlist)     | List of orders                 |   
