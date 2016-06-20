@@ -7,6 +7,7 @@ Coinfide platform supports the following methods:
 * [Get token](#get-token-authtoken)
 * [Create order](#create-order-ordercreate)
 * [Refund order](#refund-order-orderrefund)
+* [Get order list)(#get-order-list-orderlist)
 
 
 # Get token, ```/auth/token```
@@ -74,3 +75,21 @@ Refunds an order, fully or partially.
 | errorData   |          | [ErrorData](API-objects#errordata) | Present only on failure        |
 | orderId     |          | String | Order ID in Coinfide platform                              |
 | order       |          | [Order](API-objects#order) | Order object                           |
+
+# Get order list, ```/order/list```
+
+Gets a list of orders between provided dates
+
+## Order list request
+
+| Parameter | Required | Type             | Description                         |
+|-----------|:--------:|------------------|-------------------------------------|
+| dateFrom  | *        | String           | From date, in format YYYYMMDDHHmmss |
+| dateTo    | *        | String           | To date, in format YYYYMMDDHHmmss   |
+
+## Response
+
+| Parameter   | Required | Type   | Description                                                |
+|-------------|:--------:|--------|------------------------------------------------------------|
+| errorData   |          | [ErrorData](API-objects#errordata) | Present only on failure        |
+| orderList   |          | [Order](API-objects#orderlist)     | List of orders                 |                              
