@@ -7,7 +7,7 @@ Coinfide platform supports the following methods:
 * [Get token](#get-token-authtoken)
 * [Create order](#create-order-ordercreate)
 * [Refund order](#refund-order-orderrefund)
-* [Get order list)(#get-order-list-orderlist)
+* [Get order list](#get-order-list-orderlist)
 
 
 # Get token, ```/auth/token```
