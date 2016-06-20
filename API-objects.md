@@ -6,9 +6,13 @@
 * [ErrorData](#errordata)
 * [Order](#order)
 * [OrderItem](#orderitem)
+* [OrderList](#orderlist)
+* [OrderShort](#ordershort)
 * [Phone](#phone)
 * [Tax](#tax)
 * [Transaction](#transaction)
+* [WrappedOrder](#wrappedorder)
+
 
 ## Account
 
@@ -287,6 +291,28 @@ Account represents Buyer, Seller or any other person involved in payment process
 | I    | Item     |
 | S    | Shipping |
 
+## OrderList
+
+| Parameter       | Required | Type             | Description      |
+|-----------------|:--------:|------------------|------------------|
+| orderList       | *        |[Order](#order)[] | Orders           |
+
+## OrderShort
+
+| Parameter         | Required | Type                | Description                             |
+|-------------------|:--------:|---------------------|-----------------------------------------|
+| externalOrderId   |          | String              | Order ID in external system             |
+| uid               |          | String(36)          | Order UID in Coinfide platform          |
+| status            |          | String(2)           | Order status, see [possible order statuses](#possible-order-statuses) |
+| seller            | *        | [Account](#account) | Order seller object                     |
+| buyer             | *        | [Account](#account) | Order buyer object                      |
+| amountTotal       |          | BigDecimal(14,2)    | Order total amount. If received, it will be validated against calculated order total |
+| currencyCode      | *        | String(3)           | ISO currency code                       |
+| status            | *        | String(2)           | Order status                            |
+| testOrder         |          | Boolean             | Is this s test order?                   |
+| merchantUrl       |          | String              | Merchant URL                            |
+| transactions      | *        | [Transaction](#transaction)[] | Effective order transaction   |
+
 ## Parameter
 
 | Parameter | Required | Type   | Description     |
@@ -393,3 +419,11 @@ Account represents Buyer, Seller or any other person involved in payment process
 | RC   | Transfer to Rolling Reserve   |
 | CR   | Correction                    |
 | TA   | Fee                           |
+
+
+## WrappedOrder 
+
+| Parameter         | Required | Type                      | Description  |
+|-------------------|:--------:|---------------------------|--------------|
+| order             | *        | [Order](#order)           | Order        |
+| redirectUrl       | *        | String                    | Redirect URL |
