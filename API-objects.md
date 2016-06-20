@@ -331,10 +331,13 @@ Account represents Buyer, Seller or any other person involved in payment process
 
 ## Phone 
 
-| Parameter   | Required | Type       | Description        |
-|-------------|:--------:|------------|--------------------|
-| countryCode | *        | String(3)  | Phone country code |
-| number      | *        | String(25) | Phone number       |
+Pass countryCode + number together or fullNumber alone.
+
+| Parameter   | Required | Type       | Description                    |
+|-------------|:--------:|------------|--------------------------------|
+| countryCode | */-      | String(3)  | Phone country code             |
+| number      | */-      | String(25) | Phone number                   |
+| fullNumber  | -/*      | String(35) | Phone number with country code |
 
 ### JSON example
 
