@@ -8,7 +8,8 @@ Coinfide platform supports the following methods:
 * [Create order](#create-order-ordercreate)
 * [Refund order](#refund-order-orderrefund)
 * [Get order list](#get-order-list-orderlist)
-
+* [Get order details](#get-order-detauls-orderdetails)
+* [Set order status](#set-order-status-orderstatus)
 
 # Get token, ```/auth/token```
 
@@ -92,4 +93,41 @@ Gets a list of orders between provided dates
 | Parameter   | Required | Type   | Description                                                |
 |-------------|:--------:|--------|------------------------------------------------------------|
 | errorData   |          | [ErrorData](API-objects#errordata) | Present only on failure        |
-| orderList   |          | [Order](API-objects#orderlist)     | List of orders                 |                              
+| orderList   | *        | [Order](API-objects#orderlist)     | List of orders                 |
+
+# Get order details, ```/order/details```
+
+Retrieves order details. Only uid OR externalOrderId must be present!
+
+## Order details request
+
+| Parameter          | Required | Type             | Description                         |
+|--------------------|:--------:|------------------|-------------------------------------|
+| uid                | *        | String(36)       | Order UID (Coinfide ID)             |
+| externalOrderId    | *        | String           | External order id (from Merchant)   |
+
+## Response
+
+| Parameter   | Required | Type   | Description                                                |
+|-------------|:--------:|--------|------------------------------------------------------------|
+| errorData   |          | [ErrorData](API-objects#errordata) | Present only on failure        |
+| orderList   | *        | [Order](API-objects#orderlist)     | List of orders                 |
+
+
+# Set order status, ```/order/status```
+
+Changes order status, see [possible order statuses](API-objects#possible-order-statuses)
+
+## Order status request
+
+| Parameter | Required | Type             | Description             |
+|-----------|:--------:|------------------|-------------------------|
+| uid       | *        | String(36)       | Order UID (Coinfide ID) |
+| status    | *        | String(2)        | New order status        |
+
+## Response
+
+| Parameter   | Required | Type   | Description                                                |
+|-------------|:--------:|--------|------------------------------------------------------------|
+| errorData   |          | [ErrorData](API-objects#errordata) | Present only on failure        |
+| orderList   | *        | [Order](API-objects#orderlist)     | List of orders                 |   
