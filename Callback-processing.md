@@ -14,14 +14,14 @@ Callback is a POST request; raw POST data contains JSON with the following field
 |-----------------|:--------:|------------------|------------------------------------------------------------|
 | externalOrderId |          | String           | Merchant's order ID                                        |
 | uid             | *        | String(36)       | Coinfide platform's unique order id                        |
-| seller          | *        | [Account](../API-objects#account) | Seller information                        |
-| buyer           | *        | [Account](../API-objects#account) | Buyer information                         |
+| seller          | *        | [Account](API-objects#account) | Seller information                        |
+| buyer           | *        | [Account](API-objects#account) | Buyer information                         |
 | amountTotal     | *        | BigDecimal(14,2) | Total computed order amount                                |
 | currencyCode    | *        | String(3)        | ISO currency code                                          |
-| status          | *        | String(2)        | One of [possible order statuses](../API-objects#possible-order-statuses) |
+| status          | *        | String(2)        | One of [possible order statuses](API-objects#possible-order-statuses) |
 | testOrder       | *        | Boolean          | Indicates whether the order was made using test account () |
 | merchantURl     | *        | String           | Callback URL                                               |
-| transactions    |          | [Transaction](../API-objects#transaction)[] | List of order transactions      |
+| transactions    |          | [Transaction](API-objects#transaction)[] | List of order transactions      |
 
 # Verification
 
