@@ -4,7 +4,7 @@ Coinfide platform makes HTTP callbacks to merchant-defined URL upon any change i
 
 Coinfide expects your callback processor to return "OK" (without quotes). Upon different return value the platform will continue to issue callbacks requests, increasing the delay between them.
 
-Please note that ```successUrl``` and ```failUrl``` properties of [Order object](../API-objects#order) are not callback URLs, they are used only for user redirection.
+Please note that ```successUrl``` and ```failUrl``` properties of [Order object](API-objects#order) are not callback URLs, they are used only for user redirection.
 
 # Technical details
 
