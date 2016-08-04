@@ -4,7 +4,7 @@ Coinfide platform makes HTTP callbacks to merchant-defined URL upon any change i
 
 Coinfide expects your callback processor to return "OK" (without quotes). Upon different return value the platform will continue to issue callbacks requests, increasing the delay between them.
 
-Please note that ```successUrl``` and ```failUrl``` properties of [Order object](API-objects#order) are not callback URLs, they are used only for user redirection.
+```successUrl``` property of [Order object](API-objects#order) is also a callback URLs, that can also be validated (see below).
 
 # Technical details
 
@@ -32,3 +32,18 @@ if (md5(POST_RAW_BODY + Secret) = headers[X-Body-Checksum]) {
     //the callback is valid, process it
 }
 ```
+
+# Success URL verification
+
+Return request to your ```successUrl``` contains POST data and checksum. It contains the following POST fields:
+
+| Parameter         | Type             | Description                                                |
+|-------------------|------------------|------------------------------------------------------------|
+| orderUid          | String           | Coinfide order UID                                         |
+| orderNumber       | String           | Coinfide order number                                      |
+| amountTotal       | BigDecimal(14,2) | Total order amount                                         |
+| currencyCode      | String           | 3 letter currency code                                     |
+| status            | String(2)        | One of [possible order statuses](API-objects#possible-order-statuses) |
+| transactionUid    | String           | Last transaction id                                        |
+| paymentMethodCode | String           | Payment method                                             |
+| checksum          | String           | Checksum for validation                                    |
