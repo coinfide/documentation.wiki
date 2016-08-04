@@ -51,8 +51,11 @@ Return request to your ```successUrl``` contains POST data and checksum. It cont
 To validate the request, please encode all POST fields but checksum as HTTP request, add your secret and compute an md5 hash comparing it with provided checksum:
 
 ```
-body = "orderId=" + POST[orderId] + "&" + "orderNumber=" + POST[orderNumber] + "&" + "amountTotal" .... //combine all POST fields but secret
-if (md5(body + Secret) = POST[checksum]) {
+Body = "orderId=" + POST[orderId] +
+     "&" + "orderNumber=" + POST[orderNumber] +
+     "&" + "amountTotal" .... //combine all POST fields but secret
+
+if (md5(Body + Secret) = POST[checksum]) {
     //the callback is valid, process it
 }
 ```
