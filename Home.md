@@ -9,5 +9,6 @@ To begin with, please read [Starting up and registration](Starting-up) section t
 *Plugins:*
 
 * [Magento](https://github.com/coinfide/magento)
+* [Joomla/Virtuemart3](https://github.com/coinfide/virtuemart3)
 
 In case of any question, feel free to cotact us on ask@coinfide.com.
