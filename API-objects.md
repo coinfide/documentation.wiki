@@ -23,8 +23,9 @@ Account represents Buyer, Seller or any other person involved in payment process
 | email                        | *        | String(255)         | Email                          |
 | phone                        |          | [Phone](#phone)     | Phone                          |
 | externalUid                  |          | String(50)          | Account UID in external system |
-| name                         |          | String(255)         | Name                           |
-| surname                      |          | String(255)         | Surname                        |
+| name                         | -/*      | String(50)          | Name                           |
+| surname                      | -/*      | String(50)          | Surname                        |
+| birthDate                    |          | String(50)          | Birth date, format yyyyMMddHHmmss |
 | language                     |          | String(2)           | ISO language code              |
 | address                      |          | [Address](#address) | Address                        |
 | website                      |          | String(2048)        | Website                        |
@@ -58,11 +59,11 @@ Account represents Buyer, Seller or any other person involved in payment process
 | Parameter         | Required | Type        | Description         |
 |-------------------|:--------:|-------------|---------------------|
 | countryCode       | *        | String(2)   | ISO country code    |
-| city              | *        | String(255) | City                |
-| firstAddressLine  | *        | String(255) | First address line  |
-| secondAddressLine |          | String(255) | Second address line |
-| state             |          | String(255) | State               |
-| postalCode        |          | String(255) | Postal code         |
+| city              | *        | String(50)  | City                |
+| firstAddressLine  | *        | String(60)  | First address line  |
+| secondAddressLine |          | String(60)  | Second address line |
+| state             |          | String(50)  | State               |
+| postalCode        | *        | String(10)  | Postal code         |
 
 ### JSON example
 
