@@ -20,3 +20,11 @@ and Redirect URL to eShop;
 1. Coinfide platform updates payment transactions and performs internal logic and redirects to Success or Fail page;
 1. On payment status update external PSP sends callback to Coinfide platform;
 1. Coinfide platform updates transaction and sends [Callback](Callback-processing) to Merchant’s eShop.
+
+Upon redirection to Payment from, the following parameters may be passed:
+
+| Parameter         | Values             | Explanation                          |
+|-------------------|--------------------|--------------------------------------|
+| t                 | default/iframe     | Form integration type                |
+| f                 |                    | formUid if you are using custom form |
+| language          | en/ru/lv           | Desired interface language           |
