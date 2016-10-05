@@ -11,4 +11,8 @@ To begin with, please read [Starting up and registration](Starting-up) section t
 * [Magento](https://github.com/coinfide/magento)
 * [Joomla/Virtuemart3](https://github.com/coinfide/virtuemart3)
 
+*Requirements:*
+
+Coinfide uses TLS 1.2. It means OpenSSL version > 1.0.1 and Curl > 7.43, check the library versions you are using.
+
 In case of any question, feel free to cotact us on ask@coinfide.com.
