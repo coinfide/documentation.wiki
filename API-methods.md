@@ -17,27 +17,27 @@ There are two types of calls, one creates new token (other tokens are not invali
 
 ## New token request
 
-| Parameter | Required | Type   | Description           |
-|-----------|:--------:|--------|-----------------------|
-| username  | *        | String | Merchant API username |
-| password  | *        | String | Metchant API password |
+| Parameter | Required | Type        | Description           |
+|-----------|:--------:|-------------|-----------------------|
+| username  | *        | String(150) | Merchant API username |
+| password  | *        | String(50)  | Merchant API password |
 
 
 ## Refresh token request
 
-| Parameter     | Required | Type   | Description                     |
-|---------------|:--------:|--------|---------------------------------|
-| refreshToken  | *        | String | Refresh token of existing token |
+| Parameter     | Required | Type       | Description                     |
+|---------------|:--------:|------------|---------------------------------|
+| refreshToken  | *        | String(50) | Refresh token of existing token |
 
 ## Response
 
-| Parameter    | Required | Type    | Description                                    |
-|--------------|:--------:|---------|------------------------------------------------|
-| success      | *        | Integer | Success indication, 1 or 0                     |
-| errorData    | *        | String  | Present only on failure                        |
-| accessToken  | *        | String  | Access token                                   |
-| refreshToken | *        | String  | Refresh token to use in token refresh requests |
-| expiresIn    | *        | String  | Token lifetime, default 3600                   |
+| Parameter    | Required | Type       | Description                                    |
+|--------------|:--------:|------------|------------------------------------------------|
+| errorData    | *        | (API-objects#errordata) | Present only on failure           |
+| accessToken  | *        | String(50) | Access token                                   |
+| expiresIn    | *        | Integer    | Access token lifetime, default 3600            |
+| refreshToken | *        | String(50) | Refresh token to use in token refresh requests |
+
 
 # Create order, ```/order/create```
 
@@ -54,8 +54,7 @@ Posts and order to Coinfide system. Payment form URL is returned.
 | Parameter   | Required | Type   | Description                                                |
 |-------------|:--------:|--------|------------------------------------------------------------|
 | errorData   |          | [ErrorData](API-objects#errordata) | Present only on failure        |
-| orderId     |          | String | Order ID in Coinfide platform                              |
-| state       |          | String | Order operation status, possible value: "success"          |
+| order       |          | [Order](API-objects#order) | Order object                      |
 | redirectUrl |          | String | URL of a payment form, user must be redirected to this url |
 
 # Refund order, ```/order/refund```
@@ -66,9 +65,9 @@ Refunds an order, fully or partially.
 
 | Parameter | Required | Type             | Description                    |
 |-----------|:--------:|------------------|--------------------------------|
-| uid       | *        | String           | Order UID in Coinfide platform |
-| admount   | *        | BigDecimal(14,2) | Refund amount                  |
-| comment   |          | String           | Additional comment             |
+| uid       | *        | String(36)       | Order UID in Coinfide platform |
+| amount    | *        | BigDecimal(14,2) | Refund amount                  |
+| comment   |          | String(255)      | Additional comment             |
 
 ## Response
 
@@ -85,8 +84,8 @@ Gets a list of orders between provided dates
 
 | Parameter | Required | Type             | Description                         |
 |-----------|:--------:|------------------|-------------------------------------|
-| dateFrom  | *        | String           | From date, in format YYYYMMDDHHmmss |
-| dateTo    | *        | String           | To date, in format YYYYMMDDHHmmss   |
+| dateFrom  | *        | String(14)       | From date, in format YYYYMMDDHHmmss |
+| dateTo    | *        | String(14)       | To date, in format YYYYMMDDHHmmss   |
 
 ## Response
 
@@ -111,7 +110,7 @@ Retrieves order details. Only uid OR externalOrderId must be present!
 | Parameter   | Required | Type   | Description                                                |
 |-------------|:--------:|--------|------------------------------------------------------------|
 | errorData   |          | [ErrorData](API-objects#errordata) | Present only on failure        |
-| orderList   | *        | [OrderList](API-objects#orderlist)     | List of orders                 |
+| orderList   | *        | [OrderList](API-objects#orderlist) | List of orders                 |
 
 
 # Set order status, ```/order/status```
@@ -130,4 +129,4 @@ Changes order status, see [possible order statuses](API-objects#possible-order-s
 | Parameter   | Required | Type   | Description                                                |
 |-------------|:--------:|--------|------------------------------------------------------------|
 | errorData   |          | [ErrorData](API-objects#errordata) | Present only on failure        |
-| orderList   | *        | [OrderList](API-objects#orderlist)     | List of orders                 |   
+| order       |          | [Order](API-objects#order) | Order object                           |
