@@ -64,17 +64,17 @@ Refunds an order, fully or partially.
 
 ## Refund request
 
-| Parameter | Required | Type             | Description                   |
-|-----------|:--------:|------------------|-------------------------------|
-| orderId   | *        | String           | Order ID in Coinfide platform |
-| admount   | *        | BigDecimal(14,2) | Refund amount                 |
+| Parameter | Required | Type             | Description                    |
+|-----------|:--------:|------------------|--------------------------------|
+| uid       | *        | String           | Order UID in Coinfide platform |
+| admount   | *        | BigDecimal(14,2) | Refund amount                  |
+| comment   |          | String           | Additional comment             |
 
 ## Response
 
 | Parameter   | Required | Type   | Description                                                |
 |-------------|:--------:|--------|------------------------------------------------------------|
 | errorData   |          | [ErrorData](API-objects#errordata) | Present only on failure        |
-| orderId     |          | String | Order ID in Coinfide platform                              |
 | order       |          | [Order](API-objects#order) | Order object                           |
 
 # Get order list, ```/order/list```
